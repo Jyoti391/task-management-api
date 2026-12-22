@@ -1,11 +1,20 @@
-# Task Management Project
+# Task Management API
 
-## Project Overview
-A simple Node.js and Express Task Management API that allows users to view tasks and check API health.
+A small REST API built with Node.js and Express 5 for a Web Technologies Lab assignment. It returns a list of five sample tasks.
 
-## Setup Instructions
+## Run it
 
-1. **Clone the repository**
 ```bash
-git clone https://github.com/jyoti391/WEB-Lab--1.git
-cd WEB-Lab--1
+git clone https://github.com/Jyoti391/task-management-api.git
+cd task-management-api
+npm install
+npm start
+```
+
+The server runs on http://localhost:3000.
+
+## Endpoint
+
+| Method | Path | Returns |
+| :--- | :--- | :--- |
+| GET | `/tasks` | Five sample tasks with title, status, priority and creation date |
